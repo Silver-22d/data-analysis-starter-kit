@@ -28,21 +28,26 @@ Free plans have usage limits, so check each site for current details.
 
 Python:
 
-    numbers = [50000, 60000, 55000, 58000, 900000]
-    print(sum(numbers) / len(numbers))
+```python
+numbers = [50000, 60000, 55000, 58000, 900000]
+print(sum(numbers) / len(numbers))
+```
 
 R:
 
-    numbers <- c(50000, 60000, 55000, 58000, 900000)
-    print(mean(numbers))
+```r
+numbers <- c(50000, 60000, 55000, 58000, 900000)
+print(mean(numbers))
+```
 
 Both should print 224600, the mean from Guide 1.
 
 ## Common problems
 
+- **"Unexpected indent" in Python:** the code was pasted with extra spaces at the start of a line. Delete those spaces so every line starts at the left edge.
 - **Nothing happens when you run a cell:** wait a few seconds, as the online tools can be slow to start.
-- **"Command not found" or an error message:** copy the error message and search for it, or ask for help in an Issue on this repository.
+- **Any other error message:** copy it and search for it, or ask for help in an Issue on this repository.
 
 ## Next guide
 
-Guide 3 (planned): Loading and inspecting a dataset.
+Guide 3: Loading and inspecting a dataset.
